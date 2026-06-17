@@ -1,0 +1,9 @@
+# Local environment variables containing private API keys
+.env
+
+# ChromaDB local storage data files
+chroma_db/
+
+# Python cache files
+__pycache__/
+*.pyc
